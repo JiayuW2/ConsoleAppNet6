@@ -1,0 +1,14 @@
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\bin\Debug\net6.0\ConsoleAppNet6.exe
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\bin\Debug\net6.0\ConsoleAppNet6.deps.json
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\bin\Debug\net6.0\ConsoleAppNet6.runtimeconfig.json
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\bin\Debug\net6.0\ConsoleAppNet6.dll
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\bin\Debug\net6.0\ConsoleAppNet6.pdb
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ConsoleAppNet6.GeneratedMSBuildEditorConfig.editorconfig
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ConsoleAppNet6.AssemblyInfoInputs.cache
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ConsoleAppNet6.AssemblyInfo.cs
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ConsoleAppNet6.csproj.CoreCompileInputs.cache
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ConsoleAppNet6.dll
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\refint\ConsoleAppNet6.dll
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ConsoleAppNet6.pdb
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ConsoleAppNet6.genruntimeconfig.cache
+D:\UI-Porting\ConsoleAppNet6\ConsoleAppNet6\obj\Debug\net6.0\ref\ConsoleAppNet6.dll
